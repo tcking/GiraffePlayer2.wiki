@@ -32,3 +32,6 @@ PlayerManager.getInstance().getDefaultVideoInfo()
    //Use persistent connections for all players
   .addOption(Option.create(IjkMediaPlayer.OPT_CATEGORY_FORMAT, "multiple_requests", 1L))
 ```
+
+## Q6: How to set Cookie?
+`videoInfo.addOption(Option.create(IjkMediaPlayer.OPT_CATEGORY_FORMAT, "headers", "Cookie: key=value\n"))`
